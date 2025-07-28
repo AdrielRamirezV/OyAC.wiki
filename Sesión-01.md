@@ -1,6 +1,6 @@
 # Sesión de Teoría 1: Introducción a los computadores
 
--   **Tiempo**: 1h\
+-   **Tiempo**: 1h
 -   **Objetivos de la sesión**:
     -   Presentación de la asignatura
     -   Introducción a los computadores
@@ -9,14 +9,14 @@
 ## Contenido
 
 -   [Introducción](#introducci%C3%B3n)
-    -   [Era digital](#era-digital)\
-    -   [Circuitos digitales](#circuitos-digitales)\
-    -   [Niveles](#niveles)\
-    -   [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)\
+    -   [Era digital](#era-digital)
+    -   [Circuitos digitales](#circuitos-digitales)
+    -   [Niveles](#niveles)
+    -   [Electrónica digital. Circuitos cableados](#electr%C3%B3nica-digital-circuitos-cableados)
 -   [La máquina universal: Computadores](#la-m%C3%A1quina-universal-computadores)
-    -   [Componentes del computador](#componentes-del-computador)\
-    -   [Clases de computadores](#clases-de-computadores)\
--   [Objetivos de la asignatura](#objetivos-de-la-asignatura)\
+    -   [Componentes del computador](#componentes-del-computador)
+    -   [Clases de computadores](#clases-de-computadores)
+-   [Objetivos de la asignatura](#objetivos-de-la-asignatura)
 -   [Lecturas del libro de referencia](#lecturas-del-libro-de-referencia)
 -   [Para saber más](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01#para-saber-m%C3%A1s)\
 -   [Licencia](#licencia)
