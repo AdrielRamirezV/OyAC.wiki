@@ -36,7 +36,7 @@ Pero es que además, gracias al [segundo teorema de Nyquist](https://es.wikipedi
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-07/intro-02.jpg)
 
-### Circuitos digitales {#circuitos-digitales}
+### Circuitos digitales
 
 Los **circuitos digitales** son los que trabajan con **números**. Y sólo con números. Sólo realizan tres operaciones con los números: **Almacenar**, **transportar** y **manipular**
 
@@ -52,7 +52,7 @@ Cualquier **número** se puede representar mediante **dígitos binarios** (bits)
 
 Por sus **entradas** llegan **bits**, que son manipulados, almacenados y transportados, y como **resultado** se obtienen más bits que se sacan por las **salidas**
 
-### Niveles {#niveles}
+### Niveles
 
 En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. El modelo es como el que ya conocéis de las **capas de red**. En cada capa se introduce una **abstracción**, y permite abordar nuevos problemas sin tener que conocer los detalles de los **niveles inferiores**. Estos son algunos de los niveles en la tecnología actual:
 
@@ -92,7 +92,7 @@ A partir de circuitos lógicos podemos construir una **máquina más general**. 
 
 Sin duda, el **computador** es uno de los grandes inventos de la humanidad
 
-### Componentes del computador {#componentes-del-computador}
+### Componentes del computador
 
 El **computador** es un **sistema digital** que recibe unos **datos de entrada**, los **procesa** y genera unos **datos de salida**. La forma de realizar este procesado está **definido por el programa**. Según el programa que se haya cargado, los datos se procesan de una forma u otra
 
@@ -108,7 +108,7 @@ Fue propuesto en 1945 por **Von Neumann** y **Eckert-Mauchly** en el primer borr
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S01/computer-03.png)
 
-### Clases de computadores {#clases-de-computadores}
+### Clases de computadores
 
 Tradicionalmente, los computadores se han **clasificado** según el **tipo de aplicación** en:
 
@@ -127,7 +127,7 @@ A partir del **año 2011**, el número de **móviles** fabricados por año (smar
 -   **La nube** (Cloud computing). Grandes cantidades de servidores que ofrecen **servicios** sobre Internet. Están situados en **centros de datos** denominados **WSCs** (Warehouse scale computers). Por ejemplo, Amazon y Google tienes sus WSC con más de **100.000 servidores**, que los alquilan a otras empresas para proporcionar servicios de software\
     ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S01/Amazon-WSC.jpg)
 
-## Objetivos de la asignatura {#objetivos-de-la-asignatura}
+## Objetivos de la asignatura
 
 El **rendimiento** de los ordenadores es muy importante. Como ingenieros, siempre queremos **obtener el mayor rendimiento**: que los programas se ejecuten a la máxima velocidad, usando la menor cantidad posible de recursos. Para ello hay que conocer el **funcionamiento interno de los computadores**
 
@@ -142,7 +142,7 @@ Los **objetivos** de esta asignatura los resumimos en las siguientes **preguntas
 
 Como Ingenieros, **conocer las respuestas** a estas preguntas nos permitirán: \* **Mejorar el rendimiento de un programa** \* **Determinar la máquina con las características más adecuadas para ejecutar una determinada aplicación**
 
-## Lecturas del libro de referencia {#lecturas-del-libro-de-referencia}
+## Lecturas del libro de referencia
 
 Os propongo que leáis estas páginas del libro de referencia: "Computer Organization and Design. Hardware/Software interface. Risc-V"
 
@@ -160,7 +160,7 @@ Os propongo que leáis estas páginas del libro de referencia: "Computer Organiz
 -   Título informal de la clase: "Todo es número..."
 -   El mundo digital se sustenta en números. Necesitamos circuitos digitales para trabajar con esos números. Los circuitos físicos están cableados y tienen un propósito específico. Frente a ellos surgió la idea de Máquina universal: la CPU: su comportamiento se determina por un programa (que no son más que números guardados en una memoria)
 
-# Licencia {#licencia}
+# Licencia
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
