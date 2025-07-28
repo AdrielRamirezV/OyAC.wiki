@@ -26,7 +26,7 @@
 
 **¿Cómo funciona un computador?** **¿Cómo se relaciona el hardware con el Software?** **¿Cómo conseguir que un computador vaya más rápido?** Las respuestas a estas preguntas las estudiaremos en detalle en esta asignatura. **Los computadores** son una de las creaciones **más complejas** hechas por los humanos. Para entenderlos hay que hacer un **largo viaje** por los **conceptos** y las **abstracciones**. Pero empecemos por el principio: **los números**
 
-### Era digital {#era-digital}
+### Era digital
 
 Vivimos en un **mundo digital**: televisión digital, radio digital, circuitos digitales...Es la era digital ¿Pero esto qué significa? Simplemente que **TODO son números**. Toda la información que recibimos son números. Las imágenes que nos llegan por la televisión son en realidad números. Los sonidos que escuchamos son números. Las Apps que ejecutamos en nuestros móviles son números. Los documentos que enviamos por internet son ... ¡Números!
 
