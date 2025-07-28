@@ -47,7 +47,7 @@ Hay algo que permanece constante en el diseño los computadores: la **rápida ev
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Ley_de_Moore.png)  
 (Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Moore))  
 
-Así, en los proyectos grandes, que duran varios años, desde la especificación inicial hasta que el prototipo del nuevo ordenador está terminado, los recursos de los chips se habrán duplicado o cuadriplicado. Los ingenieros deben anticiparse a eso, y tenerlo en cuenta. ┬┐Dónde estará la tecnología dentro de dos años?
+Así, en los proyectos grandes, que duran varios años, desde la especificación inicial hasta que el prototipo del nuevo ordenador está terminado, los recursos de los chips se habrán duplicado o cuadriplicado. Los ingenieros deben anticiparse a eso, y tenerlo en cuenta. ¿Dónde estará la tecnología dentro de dos años?
 
 ### Usar Abstracciones para simplificar el diseño
 
